@@ -1,7 +1,7 @@
 import React,{useRef,useState} from 'react'
 import {createRoot} from 'react-dom/client'
 import '@fontsource-variable/manrope'
-import {ArrowUpRight,ArrowDown,Phone,Workflow,PanelsTopLeft,Server,Database,ShoppingBag,Cloud,Bot,Mail,X,Menu,Globe,ArrowUp,Copy,Check,Plus} from 'lucide-react'
+import {ArrowUpRight,ArrowDown,MessageCircle,Workflow,PanelsTopLeft,Server,Database,ShoppingBag,Cloud,Bot,Mail,X,Menu,Globe,ArrowUp,Copy,Check,Plus} from 'lucide-react'
 import portrait from './portrait.png'
 import './portfolio.css'
 
@@ -65,7 +65,7 @@ function Contact(){
   try{await navigator.clipboard.writeText(email);set('Copied')}catch{set('Select the address to copy')}
   setTimeout(()=>set('Copy email'),2400)
  }
- return <footer id="contact"><div className="wrap"><small>Get in touch</small><h2>Let’s talk<span>.</span></h2><div className="email"><a href={'mailto:'+email}>{email}</a><button onClick={copy} aria-label={state}>{state==='Copied'?<Check/>:<Copy/>}</button><small aria-live="polite">{state!=='Copy email'&&state}</small></div><a className="phone" href="tel:+923032563283"><Phone size={20}/>0303 2563283</a><div className="bar"><Socials/><a href="#home" aria-label="Back to top"><ArrowUp/></a></div></div></footer>
+ return <footer id="contact"><div className="wrap"><small>Get in touch</small><h2>Let’s talk<span>.</span></h2><div className="email"><a href={'mailto:'+email}>{email}</a><button onClick={copy} aria-label={state}>{state==='Copied'?<Check/>:<Copy/>}</button><small aria-live="polite">{state!=='Copy email'&&state}</small></div><a className="phone" href="https://wa.me/923032563283" target="_blank" rel="noopener noreferrer"><MessageCircle size={20}/>WhatsApp · 0303 2563283</a><div className="bar"><Socials/><a href="#home" aria-label="Back to top"><ArrowUp/></a></div></div></footer>
 }
 function App(){
  const [open,set]=useState(false)
