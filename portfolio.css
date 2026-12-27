@@ -94,8 +94,8 @@ footer h2{font-size:16vw}
 h1{word-spacing:.065em}.links,footer .bar{flex-wrap:wrap}@media(min-width:801px){.hero{min-height:max(min(44vw,640px),clamp(530px,68svh,800px))}}
 
 .hero{display:grid;grid-template-columns:minmax(0,1fr) 39%;justify-items:end;padding:36px 0}.copy{justify-self:start}
-.portrait{position:relative;border-radius:16px;background:#202737}
-.portrait img{scale:1.36;transform-origin:50% 6%;filter:grayscale(100%) contrast(1.1)}
+.portrait{justify-self:center;position:relative;border-radius:16px;background:#202737}
+.portrait img{scale:1.21;transform-origin:50% 6%;filter:grayscale(100%) contrast(1.1)}
 .portrait:after{content:'';position:absolute;inset:0;background:linear-gradient(170deg,#3149730a 50%,#07132966);box-shadow:inset 0 0 0 1px #ffffff26;border-radius:inherit}
 .visit{width:fit-content;padding:12px 0;color:#90b6ff;font-weight:700}
 .visit:hover{color:white}

@@ -77,7 +77,7 @@ function App(){
  <h1>Zaryab Khan<span>.</span></h1>
  <p>I build web apps and AI integrations for e-commerce. For Communify, I built the MCP server that connects the Shopify app directly to AI assistants.</p>
  <div className="actions"><a className="btn primary" href="#work">View work <ArrowDown/></a><a href={'mailto:'+email}><Mail size={19}/> Email me</a></div></div>
- <div className="portrait" style={{width:"100%",maxWidth:460,minWidth:0,aspectRatio:"1 / 1.07",overflow:"hidden"}}>
+ <div className="portrait" style={{width:"90%",maxWidth:400,minWidth:0,aspectRatio:"1 / 1.07",overflow:"hidden"}}>
  <img src={portrait} alt="Zaryab Khan" fetchPriority="high" style={{display:"block",width:"100%",height:"100%",objectFit:"cover",objectPosition:"50% 6%"}}/>
  </div></div>
  <div className="wrap bar meta"><Socials/><Clock/></div></div>
